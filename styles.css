@@ -13,10 +13,90 @@ body {
 header, footer {
     background-color: #1e1e1e;
     color: #abb2bf;
-    padding: 10px;
+    padding: 8px;
     text-align: center;
     border-bottom: 1px solid #3e4451;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+.header-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6px;
+}
+
+/* Estilos para el modo claro */
+body.modo-claro {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+body.modo-claro header,
+body.modo-claro footer,
+body.modo-claro .container {
+    background-color: #ffffff;
+    border-color: #e0e0e0;
+}
+
+body.modo-claro h1, 
+body.modo-claro h2, 
+body.modo-claro h3 {
+    color: #2c3e50;
+}
+
+body.modo-claro a {
+    color: #0366d6;
+}
+
+body.modo-claro .descarga-cv-btn,
+body.modo-claro #tema-btn {
+    color: #2c3e50;
+    background-color: #ffffff;
+    border: 1px solid #2c3e50;
+}
+
+body.modo-claro .descarga-cv-btn:hover,
+body.modo-claro #tema-btn:hover {
+    background-color: #2c3e50;
+    color: #ffffff;
+    transform: translateY(-2px) scale(1.04);
+}
+
+body.modo-claro .descarga-cv-btn:active,
+body.modo-claro #tema-btn:active {
+    background-color: #ffffff;
+    color: #2c3e50;
+    transform: scale(0.98);
+}
+
+body.modo-claro table {
+    border-color: #e0e0e0;
+}
+
+body.modo-claro tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+body.modo-claro td, 
+body.modo-claro th {
+    border-color: #e0e0e0;
+}
+
+body.modo-claro hr {
+    border-color: #e0e0e0;
 }
 
 footer {
@@ -32,6 +112,32 @@ main {
     padding: 10px;
 }
 
+
+.descarga-cv-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #e06c75;
+    background-color: #1e1e1e;
+    border: 1px solid #e06c75;
+    border-radius: 6px;
+    box-shadow: none;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+    cursor: pointer;
+}
+.descarga-cv-btn:hover {
+    background-color: #3e4451;
+    color: #fff;
+    transform: translateY(-2px) scale(1.04);
+}
+.descarga-cv-btn:active {
+    background-color: #1e1e1e;
+    color: #abb2bf;
+    transform: scale(0.98);
+}
 .container {
     padding: 20px;
     max-width: 800px;
@@ -45,21 +151,6 @@ main {
     box-sizing: border-box;
 }
 
-/* Botón Mensaje */
-.mensaje-btn {
-    position: absolute;
-    top: 50%;
-    right: 25%;
-    transform: translate(50%, -50%);
-    padding: 8px 16px;
-    background-color: #61afef;
-    color: #1e1e1e;
-    text-decoration: none;
-    border-radius: 4px;
-    font-weight: bold;
-    border: 1px solid #3e4451;
-    transition: background-color 0.3s ease;
-}
 
 .mensaje-btn:hover {
     background-color: #4a99d3;

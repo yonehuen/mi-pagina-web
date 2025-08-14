@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nehuen GAUD</title>
+        <title>Nehuen Gaud - Administrador de Sistemas Linux | Buenos Aires</title>
+        <!-- Meta tags SEO -->
+        <meta name="description" content="Administrador de Sistemas Linux especializado en Red Hat, SUSE, Ansible y automatización de entornos críticos. Más de 5 años de experiencia en operaciones IT.">
+        <meta name="keywords" content="Administrador Linux, DevOps, Red Hat, SUSE, Ansible, AWX, Control-M, NetBackup, Veritas Cluster Server, Automatización IT, Buenos Aires">
+        <meta name="author" content="Nehuen Gaud">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://tudominio.com/">
    <link rel="icon" href="favicon.png" type="image/x-icon">
    <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
@@ -18,7 +24,17 @@
 <body>
     <header>
         <h1></h1>
-	<a href="mensaje.html" class="mensaje-btn">Mensaje</a>    </header>
+        <div class="header-btns">
+            <a href="cv-nehuen-gaud.pdf" class="descarga-cv-btn" download>Descargar CV</a>
+            <button id="tema-btn" class="descarga-cv-btn" type="button">Modo Claro</button>
+        </div>
+        <script>
+            document.getElementById('tema-btn').addEventListener('click', function() {
+                document.body.classList.toggle('modo-claro');
+                this.textContent = document.body.classList.contains('modo-claro') ? 'Modo Oscuro' : 'Modo Claro';
+            });
+        </script>
+    </header>
     <main>
         <div class="container">
             <div id="content"></div>
@@ -34,13 +50,18 @@
 ---
 
 ## **Perfil**
-- Técnico IT con más de 5 años de experiencia en soporte a usuarios y administración de sistemas Linux y Windows.
-- Competente en redes, servidores y automatización.
-- Con un enfoque en el desarrollo profesional continuo.
+Administrador Linux (Área de Operaciones). Experiencia con Red Hat, SUSE, Satellite, SUSE Manager, Ansible, AWX, Control-M, NetBackup y Veritas Cluster Server. Gestión de hardware físico mediante consolas ILO (HP), iDRAC (Dell) y XClarity (Lenovo). Enfoque en automatización y operación de entornos críticos.
 
 ---
 
 ## **Experiencia**
+
+**VOOLKIA para Banco GALICIA**
+
+_Administrador Linux_
+
+[voolkia.com](https://www.voolkia.com)
+*Dic 2024 - Actualidad*
 
 **CAREM - Comisión Nacional de Energía Atómica**
 
@@ -48,9 +69,6 @@ _Técnico IT_
 
 [argentina.gob.ar/cnea/carem](https://www.argentina.gob.ar/cnea/carem)
 *May 2022 - Presente*  
-- Soporte Técnico y Resolución de Problemas.
-- Configuración y Administración de Redes. 
-- Gestión de Servidores Y Mantenimiento de la Infraestructura. 
 
 **TEC-SER**
 
@@ -58,10 +76,6 @@ _Técnico IT_
 
 [tec-ser.com.ar](https://tec-ser.com.ar) 
 *Oct 2021 - Abr 2022*  
-- Servicio para 10 clientes.
-- Soporte Técnico y Resolución de Problemas.
-- Configuración y Administración de Redes. 
-- Gestión de Servidores Y Mantenimiento de la Infraestructura. 
 
 **BOSISIO**
 
@@ -69,16 +83,13 @@ _Técnico IT_
 
 [bosisio.com.ar](https://www.bosisio.com.ar)
 *Abr 2019 - Sep 2021*
-- Soporte Técnico y Resolución de Problemas.
-- Configuración y Administración de Redes. 
-- Gestión de Servidores Y Mantenimiento de la Infraestructura. 
 
 ---
 
 ## **Habilidades**
 | Habilidad             | Nivel       |
 |-----------------------|-------------|
-| Administración Linux  | Intermedio  |
+| Administración Linux  | Avanzado   |
 | Bash                  | Intermedio  |
 | Docker                | Intermedio  |
 | Redes                 | Intermedio  |
@@ -122,7 +133,7 @@ _U.T.N FRGP_
         </div>
    </main>
     <footer>
-        <p>&copy; 2024 Nehuen Gaud. Todos los derechos reservados.</p>
+        <p>&copy; 2025 Nehuen Gaud. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>
